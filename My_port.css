@@ -1,0 +1,369 @@
+
+
+
+
+.hero h1 {
+    font-family: 'Italiana', regular ;
+    font-size: 75px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    color: #450207;
+}
+
+.hero p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 32px;
+    font-weight: 500;
+}
+
+
+h1{
+     font-family: 'Melodarama',medium;
+     text-align:center;
+     padding-top:175px;
+     color: #450207;
+     border-color:#007Ba7  05px solid;
+     border-width: 5px;
+     -webkit-text-stroke: #085470 1px;
+      font-family: 'GrandParadiso', serif;
+}
+hr{
+     border: 0.5px solid;
+     border-color:#007Ba7;
+     width: 150px;
+     margin-top: 20px;
+     margin-bottom: 20px;
+     
+}
+
+p{
+     font-family: 'Melodarama',medium;
+     text-align:center;
+     color: #450207;
+     font-size:20px;
+     padding:15px;
+}
+
+#p1{
+     font-family: 'Melodarama',medium;
+     text-align:center;
+     color: #f0d291;
+     font-size:25px;
+     padding:15px;
+
+}
+#p2{
+     font-family:Verdana, Geneva, Tahoma, sans-serif;
+     text-align:left;
+     padding-left:50px;
+     color: #450207;
+     font-size:30px;
+}
+
+
+     
+
+#div {
+    display: flex;
+    background-color: #450207;
+    border: 0.5px solid;
+    border-radius: 5px;
+    align-items: center;
+    justify-content: space-around;
+    flex-direction: row;
+    padding: 15px;
+    gap: 20px;
+    min-height: 400px;
+    height: auto;
+}
+
+#jess{
+     text-indent:50px;
+}
+nav {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color:#450207 ;
+   border: 0.5px solid;
+    position:fixed;
+    top:0;
+    right:0;
+    left:0;
+    
+   
+}
+
+nav a {
+  float: left;
+}
+
+nav  a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 120px;
+  text-decoration: none;
+  -webkit-text-stroke: #085470 0.5px;
+  
+  
+}
+
+nav a:hover {
+  background-color:#690c11;
+   border-bottom: 3px solid #1d84aa;
+  
+}
+
+#box {
+    background-color: #450207;
+    border: 1.5px solid #007BA7;
+    border-radius: 30px;
+    padding: 5px;
+
+    overflow: hidden;
+    margin-right: 50px;
+    flex-shrink: 0;
+}
+
+#box img {
+    display: block;
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 25px;
+}
+
+#box #p1 {
+    padding: 0;
+    margin: 0;
+}
+.cursive {
+    font-family: 'Dancing Script', cursive;
+    font-size: 40px;
+    font-weight: 600;
+    color: #450207;
+}
+
+
+.education-section {
+    padding: 100px 8%;
+    background-color: #ecd094;
+    color: #450207;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.section-heading h2 {
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    font-family: 'Grand Paradiso', cursive;
+}
+
+.section-heading p {
+    font-size: 16px;
+    color: #450207;
+    opacity: 0.8;
+}
+
+.education-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.education-card {
+    background: rgba(255, 255, 255, 0.18);
+    border: 1px solid #450207;
+    border-radius: 18px;
+    padding: 35px 28px;
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.education-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(69, 2, 7, 0.15);
+}
+
+.education-card h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: #450207;
+}
+
+.education-card h4 {
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.education-card p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.education-card span {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 7px 14px;
+    background-color: #034861;
+    color: white;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.education-year {
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.skills-section {
+    padding: 100px 8%;
+    background-color: #ecd094;
+    color: #450207;
+}
+
+.skills-container {
+    max-width: 1000px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.skill-card {
+    min-width: 130px;
+    text-align: center;
+    padding: 18px 30px;
+    border: 1.5px solid #450207;
+    border-radius: 50px;
+    font-size: 17px;
+    font-weight: 600;
+    color: #450207;
+    background: transparent;
+    transition: all 0.3s ease;
+    cursor: default;
+}
+
+.skill-card:hover {
+    background-color: #450207;
+    color: #ecd094;
+    transform: translateY(-6px);
+    box-shadow: 0 8px 18px rgba(69, 2, 7, 0.2);
+}
+
+.achievements-section {
+    padding: 100px 8%;
+    background-color: #ecd094;
+    color: #450207;
+}
+
+.achievement-card {
+    max-width: 750px;
+    margin: auto;
+    padding: 45px;
+    text-align: center;
+    border: 1px solid #450207;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.18);
+    transition: all 0.4s ease;
+}
+
+.achievement-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(69, 2, 7, 0.15);
+}
+
+.achievement-label {
+    display: inline-block;
+    color:#034861 ;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.achievement-card h3 {
+    font-size: 28px;
+    margin-bottom: 18px;
+    color: #450207;
+}
+
+.achievement-card p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.achievement-year {
+    display: inline-block;
+    margin-top: 20px;
+    font-weight: bold;
+    color: #034861;
+    font-size: 18px;
+}
+
+@media screen and (max-width: 768px) {
+    .education-section,
+    .skills-section,
+    .achievements-section {
+        padding: 65px 6%;
+    }
+
+    .section-heading h2 {
+        font-size: 34px;
+    }
+
+    .education-container {
+        grid-template-columns: 1fr;
+    }
+
+    .education-card {
+        padding: 25px;
+    }
+
+    .achievement-card {
+        padding: 30px 20px;
+    }
+
+    .achievement-card h3 {
+        font-size: 23px;
+    }
+
+    .skill-card {
+        min-width: 110px;
+        padding: 14px 22px;
+        font-size: 15px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .section-heading h2 {
+        font-size: 29px;
+    }
+
+    .section-heading p {
+        font-size: 14px;
+    }
+
+    .education-card h3 {
+        font-size: 19px;
+    }
+
+    .achievement-label {
+        letter-spacing: 1.5px;
+    }
+}
+
+
+
